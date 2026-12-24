@@ -1,1 +1,2 @@
-// Public PeerJS signaling is used by default. No account or API key is required.
+// 只填房间服务的 HTTPS 根地址，留空默认直连。请勿在此写入口令或密钥。
+window.NIGHTFALL_CLOUD = "";
