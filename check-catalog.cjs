@@ -40,3 +40,13 @@ const js=fs.readFileSync(path.join(__dirname,'game.js'),'utf8');
 for(const marker of ['NightCatalog.build(','NightCatalog.latest.map','NightCatalog.board','NightCatalog.mystery'])assert(js.includes(marker),'大厅未接入 '+marker);
 console.log('目录检查通过。桌游 '+c.board.length+' 款，剧本杀 '+c.mystery.length+' 款。');
 console.log('当前首页依次显示 '+c.latest.map(i=>c.entries[i].title||legacyNames[i]||c.entries[i].id).join('、'));
+
+require('./music/player.js');
+const music=globalThis.NightMusic;
+for(const t of music.tracks)checkFile(t.path);
+for(const b of c.entries){if(b.bgm)assert(music.tracks.some(t=>t.id===b.bgm),b.id+' 配乐缺失')}
+for(const [id,theme] of Object.entries({goose:'feast',paw:'paw',ship:'ship',crown:'crown',bell:'fog',tide:'fog',noise:'fog'}))assert.equal(music.theme(c.entries.find(x=>x.id===id)),theme);
+const cycle=new Set();let song='ship';
+for(let i=0;i<4;i++){cycle.add(song);song=music.next(song)}
+assert(!cycle.has('fog')&&cycle.size===4&&song==='ship');
+console.log('配乐检查通过。原版悬疑曲和四首聚会曲均已接入。')
