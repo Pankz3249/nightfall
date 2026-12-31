@@ -1,0 +1,153 @@
+/* 夜幕剧社 · 首页、分类、桌游 */
+.nf-nav{gap:clamp(18px,2.45vw,43px);margin-left:clamp(28px,5vw,82px)}
+.nf-nav button[aria-current=page]{color:#ffdda3}
+.nf-page-0 .library>.bar{align-items:center}
+.nf-links{display:flex;gap:10px}
+.nf-links button{border:1px solid #3e414d;background:#191c24;color:#e6e2de;padding:7px 13px;border-radius:8px;gap:7px;font-size:14px}
+.nf-links button:hover{border-color:#cda470;color:#ffe1b2}
+.nf-links b{color:#e6c899;font-size:12px}
+.nf-page-0 .grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(13px,1.25vw,23px)}
+.nf-page-0 .caption h3{font-size:clamp(1.15rem,1.6vw,1.65rem);letter-spacing:.04em}
+.nf-page-0 .card{aspect-ratio:.78}
+.nf-page-0 .caption .metadata{gap:7px;font-size:.78rem}
+.nf-page-0 .caption .metadata span{gap:4px}
+.nf-page-0 .caption .metadata svg{width:14px}
+.nf-page-0 .badge.nf-board,.nf-page-1 .badge.nf-board{background:#162b3be6;color:#c2edfb;border:1px solid #8ac5da66}
+.nf-page-0 .badge.nf-mystery,.nf-page-1 .badge.nf-mystery{background:#331f1ce8;color:#f3dbb7;border:1px solid #d3ab7966}
+.art.crown{background-position:79% 53%;image-rendering:pixelated}
+.art.tide{background-position:79% 52%}
+.hero.nf-crown .art.crown,.hero.nf-tide .art.tide{left:14%;background-position:70% 65%}
+.hero.nf-crown .fog{background:linear-gradient(90deg,#101329 0%,#121631f7 18%,#111735ca 36%,#13244b35 64%,transparent 79%),linear-gradient(0deg,#080c2654,transparent 45%)}
+.hero.nf-tide .fog{background:linear-gradient(90deg,#101312 3%,#111716eb 21%,#101614aa 44%,transparent 78%),linear-gradient(0deg,#101415a6,transparent 43%)}
+.hero.nf-tide .art.tide{left:8%;background-position:62% 48%}
+.hero.nf-crown .btn,.hero.nf-tide .btn{min-width:0;padding-inline:20px}
+.hero.nf-crown .ctas,.hero.nf-tide .ctas{gap:10px}
+.hero.nf-crown .btn.primary{background:linear-gradient(125deg,#ffe59c,#ffc34a);border-color:#ffe98a;color:#282036;font-weight:700}
+.hero.nf-crown .btn.outline,.hero.nf-tide .btn.outline{background:#101527a8;border-color:#e4ddcc83}
+.hero.nf-crown .btn.outline:hover,.hero.nf-tide .btn.outline:hover{background:#212438e5;border-color:#f7d49e}
+.hero.nf-crown .tag,.hero.nf-tide .tag{max-width:25em;line-height:1.8;text-shadow:0 1px 7px #0d0c13;color:#e7e9f5}
+.hero.nf-crown h1 button,.hero.nf-tide h1 button{filter:drop-shadow(0 2px 6px #080d25a0)}
+.nf-local{display:flex;align-items:center;gap:20px;min-height:56px;flex-wrap:wrap;padding-block:9px;font-size:14px;color:#c5b49c}
+.nf-pdf{display:inline-block;font-size:14px;color:#e5c793;text-decoration:none;border-bottom:1px dotted #caa66690}
+.nf-local .nf-pdf{margin-left:auto}
+.nf-pdf:hover{color:#fff0ce}
+.nf-detail p.hint{margin-bottom:11px}
+.nf-detail .ctas{margin-top:22px;gap:10px;flex-wrap:wrap}
+.nf-detail .ctas button{font-size:.95rem;padding:0 15px}
+.nf-save{margin-top:16px;color:#b7cecf;font-size:14px}
+.nf-surface{min-height:65vh;isolation:isolate}
+.nf-net{padding-top:14px;background:linear-gradient(#101220 0px,#141530 400px);min-height:85vh}
+.nf-label{font-size:15px;margin:13px 0 6px;color:#efdfbf;font-weight:600}
+.nf-options{display:flex;flex-wrap:wrap;gap:6px}
+.nf-options button,.nf-faces button{border:1px solid #464961;border-radius:8px;background:#22263c;font-size:14px;color:#dcdff3;padding:7px 12px;min-height:40px}
+.nf-options button[aria-pressed=true],.nf-faces button[aria-pressed=true]{background:#443643;color:#ffe89c;border-color:#e7c078;box-shadow:0 0 0 1px #dfbd782c}
+.nf-options button:hover:not(:disabled),.nf-faces button:hover:not(:disabled){border-color:#ffcf78}
+.nf-faces{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+.nf-faces button{min-width:0;flex-direction:column;gap:4px;padding:5px 3px}
+.nf-face{display:block;flex-shrink:0;aspect-ratio:1;width:43px;background-image:url(./tables/crown0.webp);background-repeat:no-repeat;background-size:304% 203%;border-radius:6px;image-rendering:pixelated}
+.nf-faces .nf-face{width:min(100%,88px)}
+.nf-ability,.nf-box p{color:#c8cae5;font-size:14px;margin:10px 0 14px;line-height:1.76;overflow-wrap:anywhere}
+.nf-ability b,.nf-box p b{color:#ffdb90}
+.nf-box{max-width:1020px;background:#212442;border:1px solid #414972;border-radius:14px;padding:16px 21px;margin:0 auto 16px}
+.nf-box h2{font-size:1.38rem;letter-spacing:.03em}
+.nf-roomtitle{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.nf-roomtitle em{font-size:14px;font-style:normal;color:#edd092}
+.nf-box small,.nf-roomtitle>span{font-size:13px;color:#c0c4ed}
+.nf-party{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:8px;margin-top:10px}
+.nf-party>div{display:flex;align-items:center;gap:9px;min-width:0;padding:8px;border-radius:9px;background:#161b37;border:1px solid #424b76}
+.nf-party>div.self{border-color:#dda75a}
+.nf-party>div>div{min-width:0}
+.nf-party small{font-size:12px;display:block;text-overflow:ellipsis;overflow:hidden;white-space:nowrap}
+.nf-party b{font-size:14px;color:#f9efd5}
+.nf-party .red{color:#ff9b9d}.nf-party .blue{color:#82caff}
+.nf-cut{color:#ffba98;margin-left:auto;font-size:13px}
+.nf-chat{margin-top:10px}
+.nf-chat summary{font-size:14px;color:#e1e4ff;padding:4px 0;overflow-wrap:anywhere}
+.nf-chat summary::before{content:'＋';color:#fbd17f;padding-right:10px}
+.nf-chat[open] summary::before{content:'－'}
+.nf-chat form,.nf-proceed{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:14px}
+.nf-proceed{flex-wrap:wrap;color:#ffdc95}
+.nf-chat p{margin-block:6px}
+.nf-chat input{min-width:0;padding:8px 12px}
+.nf-lounge{max-width:675px;margin:24px auto 12px}
+.nf-lounge .ctas{justify-content:center}
+@media(max-width:1180px){
+ .nf-nav{margin-left:28px;gap:22px}.nf-page-0 .caption .metadata svg{display:none}
+ .nf-page-0 .caption .metadata{gap:5px}.nf-page-0 .library .caption{padding:7% 5%}
+}
+@media(max-width:960px){
+ .nf-nav{gap:17px;margin-left:22px}.nf-nav button{font-size:14px}
+ .nf-page-0 .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .nf-page-0 .card{aspect-ratio:1}.nf-page-0 .caption .metadata{font-size:.84rem;gap:8px}
+ .hero.nf-tide .btn,.hero.nf-crown .btn{padding-inline:12px}
+}
+@media(max-width:840px){
+ header .top:has(.nf-nav){height:auto;flex-wrap:wrap;row-gap:3px;padding-top:10px}
+ .nf-nav{display:flex;order:3;width:100%;height:45px;margin:0;justify-content:space-between;gap:5px}
+ .nf-nav button{font-size:15px;letter-spacing:.01em;min-width:0}
+ .nf-party{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+ .nf-page-0 .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .nf-page-0 .card{aspect-ratio:.9}
+ .nf-links{gap:6px}.nf-links button{padding:5px 10px;font-size:13px}
+ .nf-local{gap:9px;min-height:45px}.nf-local .nf-pdf{font-size:12px}.nf-local>span{font-size:13px}
+ .nf-box{padding:12px}.nf-party>div{padding:6px;gap:6px}.nf-party .nf-face{width:33px}
+ .nf-party small{font-size:11px}.nf-party b{font-size:12px}
+ .nf-cut{font-size:11px}.nf-proceed .btn{font-size:13px;padding-inline:10px}
+}
+@media(max-width:570px){
+ .hero.nf-crown,.hero.nf-tide{min-height:406px;align-items:flex-end}
+ .hero.nf-crown .art.crown,.hero.nf-tide .art.tide{left:0;background-position:76% top;background-repeat:no-repeat;background-size:auto 70%}
+ .hero.nf-tide .art.tide{background-size:auto 82%;background-position:76% top}
+ .hero.nf-crown .fog,.hero.nf-tide .fog{background:linear-gradient(0deg,#0e1221 4%,#101425fa 32%,#101322b8 49%,#11142b26 76%,transparent 88%)}
+ .hero.nf-crown h1,.hero.nf-tide h1{font-size:2.36rem}
+ .hero.nf-crown .btn,.hero.nf-tide .btn{padding:0 4px;font-size:.88rem;letter-spacing:0;flex:1}
+ .hero.nf-crown .btn svg,.hero.nf-tide .btn svg{display:none}
+ .hero.nf-crown .ctas,.hero.nf-tide .ctas{gap:6px}
+ .nf-page-0 .caption .metadata{font-size:.74rem;gap:4px}
+ .nf-page-0 .card{aspect-ratio:.78}.nf-page-0 .library>.bar{gap:6px}
+ .nf-links button{font-size:13px;gap:4px;padding:5px 7px}
+ .nf-local>span{display:none}.nf-local .nf-pdf{margin-right:auto;margin-left:0}
+ .nf-options button{padding:6px 10px;font-size:13px}
+ .nf-party>div{flex-wrap:wrap}
+ .nf-party>div>div{flex:1}.nf-cut{padding:2px 4px}
+ .nf-roomtitle h2{font-size:18px}
+}
+@media(max-width:400px){
+ .nf-nav button{font-size:14px}.nf-links button{padding-inline:6px;font-size:12px}
+ .nf-links b{display:none}.nf-links{gap:4px}
+ .nf-box{padding:10px}.nf-party .nf-face{width:24px}
+ .nf-party{gap:5px}.nf-faces button{font-size:12px}
+ .nf-page-0 .caption .metadata{font-size:.71rem}
+}
+
+/* 悬京与这船要翻，按封面主体位置调整不同屏幕的裁切。 */
+.art.ship{background-position:73% 46%}.art.bell{background-position:71% 44%}
+.hero.nf-ship .art.ship,.hero.nf-bell .art.bell{left:9%;background-position:71% 43%}
+.hero.nf-ship .fog{background:linear-gradient(90deg,#071829 2%,#0d2536f7 20%,#0e3043c9 39%,#042c4215 70%,transparent 82%),linear-gradient(0deg,#10162378,transparent 45%)}
+.hero.nf-bell .fog{background:linear-gradient(90deg,#071617 5%,#091a1df5 23%,#0b161aa8 40%,transparent 70%),linear-gradient(0deg,#140e0b70,transparent 55%)}
+.hero:is(.nf-ship,.nf-bell) .tag{max-width:22em;color:#fff6e2;text-shadow:0 1px 6px #10151e;line-height:1.8}
+.hero:is(.nf-ship,.nf-bell) .btn{min-width:0;padding-inline:18px}
+.hero:is(.nf-ship,.nf-bell) .btn.outline{background:#081b2bae;color:#ffefd3}
+.hero.nf-ship .btn.primary{background:linear-gradient(125deg,#ffe59c,#ffbd3d);color:#142535;border-color:#ffe29a;font-weight:700}
+.hero.nf-bell h1{font-size:clamp(2rem,4.5vw,4.65rem)}
+.nf-docs{display:inline-flex;flex-wrap:wrap;gap:6px 18px}
+.nf-local .nf-docs{margin-left:auto}.nf-local .nf-docs .nf-pdf{margin:0}
+.nf-face.nf-scrollface{background-image:url(./tables/bell1.webp);background-size:300% 200%;image-rendering:auto;border-radius:8px}
+.nf-net.nf-ink{background:#071518}.nf-ink .nf-box{background:#122429;border-color:#846e4e}
+.nf-ink .nf-party>div,.nf-ink .nf-faces button{background:#0c191e;border-color:#3b5252}
+.nf-ink .nf-party>div.self,.nf-ink .nf-faces button[aria-pressed=true]{border-color:#ecbb77;background:#223333}
+.nf-ink .nf-box :is(small,p,.nf-roomtitle>span){color:#c0d7d4}
+.nf-net.nf-sea{background:#10243c}.nf-sea .nf-box{background:#15384a;border-color:#357079}
+.nf-sea .nf-party>div{background:#132b3c}.nf-sea .nf-party b{overflow-wrap:anywhere}
+@media(max-width:760px){.nf-local .nf-docs{gap:6px 9px;margin:0}.hero:is(.nf-ship,.nf-bell) .btn{padding-inline:10px}}
+@media(max-width:570px){
+.hero.nf-ship,.hero.nf-bell{min-height:405px;align-items:flex-end}
+.hero.nf-ship .art.ship,.hero.nf-bell .art.bell{left:0;background-position:77% top;background-size:auto 75%;background-repeat:no-repeat}
+.hero.nf-ship .fog,.hero.nf-bell .fog{background:linear-gradient(0deg,#081725 4%,#071623fa 32%,#081624bd 51%,#0b16232b 76%,transparent 90%)}
+.hero.nf-ship h1{font-size:2.36rem}.hero.nf-bell h1{font-size:clamp(1.62rem,7.5vw,2.25rem)}
+.hero:is(.nf-ship,.nf-bell) .btn{padding:0 4px;font-size:.88rem;letter-spacing:0;flex:1}
+.hero:is(.nf-ship,.nf-bell) .ctas{gap:6px}
+.nf-local .nf-docs{flex:1;min-width:162px;flex-direction:column;align-items:flex-start}
+}
